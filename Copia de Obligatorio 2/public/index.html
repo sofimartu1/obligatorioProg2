@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>MUNDO SCORSESE</title>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header id="header">
+    <div class="logo">
+      <h1>MUNDO SCORSESE</h1>
+    </div>
+
+    <div id="saludoOverlay" class="saludo-overlay">
+      <h1 id="saludoTexto"></h1>
+    </div>
+
+    <span id="saludoUsuario"></span>
+
+    <nav>
+      <ul class="navLinks">
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#sectGeneros">Catálogo</a></li>
+        <li><a href="#favoritos">Favoritos</a></li>
+      </ul>
+    </nav>
+
+    <div class="buscar-y-logout">
+      <div class="searchBar">
+        <input type="text" id="searchInput" placeholder="Buscar películas...">
+      </div>
+      <div class="userActions">
+        <button id="btnLogout" class="button">Cerrar sesión</button>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="divHero">
+      <div class="content"></div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+
+  <div id="verMas"></div>
+
+  <!-- LOGIN -->
+  <div id="loginPopUp">
+    <div id="divLogin">
+      <h2>Login</h2>
+
+      <input id="inpEmail" type="email" placeholder="tumail@gmail.com">
+      <input id="inpPassword" type="password" placeholder="*******">
+      <button id="btnLogin" class="button">Ingresar</button>
+      <p id="error" class="error"></p>
+      <p>¿No tenés cuenta? <button id="registrar" type="button">Registrate</button></p>
+    </div>
+
+    <div id="divRegistrar">
+      <h2>Sign up</h2>
+      <input type="text" id="inpNombreRegistrar" placeholder="Tu nombre">
+      <input id="inpEmailRegistrar" type="email" placeholder="tumail@gmail.com">
+      <input id="inpPasswordRegistrar" type="password" placeholder="*******">
+      <button id="btnRegistrar" class="button">Crear cuenta</button>
+      <p id="rError" class="error"></p>
+      <p>¿Ya tenés cuenta? <button id="loguear" type="button">Iniciá sesión</button></p>
+    </div>
+  </div>
+
+  <!-- RESULTADOS DE BÚSQUEDA -->
+  <div id="searchResults" class="sectPelis" style="display:none;">
+    <h2>Resultados de búsqueda</h2>
+    <div class="rowPeli"></div>
+  </div>
+
+  <!-- CATALOGO -->
+  <div id="divApp">
+    <div class="catalogo-header">
+      <button id="btnNuevaPeli" class="buttonMini">
+        + Agregar película al catálogo
+      </button>
+    </div>
+    <section id="favoritos">
+      <h2>Mis Favoritos</h2>
+      <div id="rowFavoritos"></div>
+    </section>
+    <section id="sectGeneros"></section>
+  </div>
+
+  <!-- AMPLIACIÓN -->
+  <div id="modalAmpliacion" class="modal">
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-content">
+      <p>Obligatorio 1 | Programación 2 - Sofía Martusciello, Bruno Conde</p>
+    </div>
+  </footer>
+
+  <div id="mensajeFlotante"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
